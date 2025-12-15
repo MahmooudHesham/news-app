@@ -8,31 +8,9 @@ class HomeView extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        centerTitle: true,
-        backgroundColor: Colors.transparent,
-        title: Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Text(
-              "News",
-              style: TextStyle(
-                color: Colors.black,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-            Text(
-              "Cloud",
-              style: TextStyle(
-                color: Colors.orange,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-          ],
-        ),
-      ),
+      appBar: customAppBar(),
       body: Padding(
-        padding: const EdgeInsets.symmetric(horizontal: 14.0),
+        padding: const EdgeInsets.symmetric(horizontal: 14),
         child: CustomScrollView(
           slivers: [
             SliverToBoxAdapter(child: CategoriesListView()),
@@ -43,4 +21,24 @@ class HomeView extends StatelessWidget {
       ),
     );
   }
+}
+
+AppBar customAppBar() {
+  return AppBar(
+    centerTitle: true,
+    backgroundColor: Colors.transparent,
+    title: Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        Text(
+          "News",
+          style: TextStyle(color: Colors.black, fontWeight: FontWeight.bold),
+        ),
+        Text(
+          "Cloud",
+          style: TextStyle(color: Colors.orange, fontWeight: FontWeight.bold),
+        ),
+      ],
+    ),
+  );
 }
