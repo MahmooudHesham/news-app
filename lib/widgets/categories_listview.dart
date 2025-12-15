@@ -24,7 +24,6 @@ class CategoriesListView extends StatelessWidget {
       height: 110,
       child: ListView.builder(
         scrollDirection: Axis.horizontal,
-        padding: const EdgeInsets.symmetric(horizontal: 0),
         itemCount: categories.length,
         itemBuilder: (context, index) {
           return CategoryCard(category: categories[index]);

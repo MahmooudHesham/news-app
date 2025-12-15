@@ -32,11 +32,12 @@ class NewsTile extends StatelessWidget {
             fontWeight: FontWeight.bold,
           ),
         ),
-        const SizedBox(height: 2),
+        const SizedBox(height: 4),
         Text(
           articleModel.subTitle ?? "NO Description found!",
           maxLines: 2,
-          style: TextStyle(color: Colors.grey, fontSize: 14),
+          overflow: TextOverflow.ellipsis,
+          style: TextStyle(color: Colors.grey, fontSize: 15),
         ),
       ],
     );
